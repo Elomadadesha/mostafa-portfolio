@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مصطفى عابدين — باحث وكاتب عربي</title>
+<meta name="description" content="مصطفى عابدين، باحث وكاتب عربي من أسوان: مقالات ومواد بحثية موثقة بالمصادر، محتوى مواقع ومدونات، مواقع تعريفية وإعداد خرائط جوجل، ومحتوى شهري لحسابات التواصل.">
+<meta property="og:title" content="مصطفى عابدين — باحث وكاتب عربي">
+<meta property="og:description" content="مقالات ومواد بحثية موثقة بالمصادر، محتوى مواقع ومدونات، مواقع تعريفية، ومحتوى شهري لحسابات التواصل.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fbf8f2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbf8f2;
+    --ink:#1a1712;
+    --muted:#6b645a;
+    --line:#e5ddcf;
+    --accent:#1f5c46;
+    --accent-soft:#eef2ec;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Tajawal","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif;
+    font-weight:400;
+    font-size:18px;
+    line-height:1.95;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:0 24px}
+  a{color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  header{padding:64px 0 34px}
+  h1{
+    font-family:"Alexandria","Tajawal",sans-serif;
+    font-weight:600;
+    font-size:clamp(30px,6vw,44px);
+    line-height:1.35;
+    margin:0 0 10px;
+    letter-spacing:0;
+  }
+  .tagline{color:var(--muted);font-size:17px;margin:0}
+  nav{
+    display:flex;flex-wrap:wrap;gap:6px 22px;
+    margin-top:30px;padding-top:18px;border-top:1px solid var(--line);
+  }
+  nav a{
+    color:var(--ink);text-decoration:none;font-size:16px;font-weight:500;
+    border-bottom:1px solid transparent;padding-bottom:2px;
+  }
+  nav a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  section:first-of-type{border-top:none}
+  h2{
+    font-family:"Alexandria","Tajawal",sans-serif;
+    font-weight:600;
+    font-size:clamp(20px,3.6vw,25px);
+    line-height:1.5;
+    margin:0 0 22px;
+  }
+  .lead p{font-size:19px;margin:0 0 16px;max-width:44em}
+  .lead p:last-child{margin-bottom:0}
+
+  .service{display:grid;grid-template-columns:1fr auto;gap:2px 26px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .service:first-of-type{padding-top:0}
+  .service:last-of-type{border-bottom:none;padding-bottom:0}
+  .service h3{font-size:18.5px;font-weight:700;margin:0;line-height:1.6}
+  .service .price{color:var(--accent);font-weight:500;font-size:16px;white-space:nowrap;line-height:1.6}
+  .service p{grid-column:1/-1;margin:6px 0 0;color:var(--muted);font-size:16.5px;line-height:1.85;max-width:42em}
+
+  .work{list-style:none;padding:0;margin:0}
+  .work li{padding:22px 0;border-bottom:1px solid var(--line)}
+  .work li:first-child{padding-top:0}
+  .work li:last-child{border-bottom:none;padding-bottom:0}
+  .work .name{display:inline-block;font-weight:700;font-size:18.5px;color:var(--ink);text-decoration:none;line-height:1.6}
+  .work .name:hover{color:var(--accent)}
+  .work .kind{color:var(--muted);font-size:15.5px}
+  .work p{margin:6px 0 8px;font-size:16.5px;line-height:1.9;color:var(--ink);max-width:42em}
+  .work .visit{font-size:15.5px;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+  .work .visit:hover{border-bottom-color:var(--accent)}
+
+  .how p{margin:0;max-width:42em}
+
+  .contact-links{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 0}
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:500;font-size:16.5px;
+    padding:12px 22px;border:1px solid var(--accent);border-radius:3px;
+    background:var(--accent);color:#fdfcf9;line-height:1.5;
+  }
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .btn:hover{opacity:.9}
+  .contact p{margin:0 0 20px;color:var(--muted);font-size:16.5px;max-width:42em}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 56px;color:var(--muted);font-size:15px}
+  footer p{margin:0}
+
+  @media (max-width:520px){
+    body{font-size:17px;line-height:1.9}
+    header{padding:44px 0 28px}
+    .wrap{padding:0 20px}
+    section{padding:34px 0}
+    .service{grid-template-columns:1fr;gap:2px}
+    .service .price{margin-top:2px}
+    .lead p{font-size:17.5px}
+    .btn{display:block;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <h1>مصطفى عابدين</h1>
+    <p class="tagline">باحث وكاتب عربي · أسوان، مصر</p>
+    <nav>
+      <a href="#work">أعمالي</a>
+      <a href="#services">ما أقدّمه</a>
+      <a href="#how">طريقة العمل</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <section class="lead">
+    <p>أكتب مقالات ومواد بحثية عربية موثّقة بالمصادر، وأكتب محتوى المواقع والمدونات، وأبني مواقع تعريفية للشركات والمحلات وأضبط حضورها على خرائط جوجل، وأدير المحتوى على حسابات التواصل.</p>
+    <p>أعمل على توثيق تاريخ حجازة بقوص منذ سنوات، وأدير <a href="https://hagaza-docs.blogspot.com/" target="_blank" rel="noopener">أرشيفها الرقمي</a> ومدونتها. ومن هذا العمل تعلّمت أن المعلومة بلا مصدرها لا قيمة لها، وأن النص الجيد هو الذي يفهمه القارئ من أول قراءة.</p>
+  </section>
+
+  <section id="services">
+    <h2>ما أقدّمه</h2>
+
+    <div class="service">
+      <h3>مقال عربي موثّق</h3>
+      <span class="price">من ٢٥$</span>
+      <p>مقال من ٨٠٠ إلى ١٠٠٠ كلمة، بمراجع وهوامش، وتوثيق رقم الجزء والصفحة عند كل نقل.</p>
+    </div>
+
+    <div class="service">
+      <h3>مادة بحثية بالمصادر</h3>
+      <span class="price">من ٦٠$</span>
+      <p>بحث أو ملف من ٢٠٠٠ كلمة أو أكثر، تُنقل فيه النصوص من الكتب والوثائق بدقة، ويُوثَّق موضع كل نص.</p>
+    </div>
+
+    <div class="service">
+      <h3>محتوى موقع أو مدونة</h3>
+      <span class="price">من ١٥$ للصفحة</span>
+      <p>صفحات تعريفية ومقالات بالعربية، بأسلوب واضح يناسب جمهورك ومحركات البحث، مع تعديل واحد مجاني.</p>
+    </div>
+
+    <div class="service">
+      <h3>موقع صفحة واحدة وإعداد خرائط جوجل</h3>
+      <span class="price">من ٦٠$</span>
+      <p>صفحة تعريفية سريعة تعمل على الهاتف، تعرض نشاطك وخدماتك وطريقة الوصول إليك، مع إعداد نشاطك على خرائط جوجل.</p>
+    </div>
+
+    <div class="service">
+      <h3>محتوى شهري لحسابات التواصل</h3>
+      <span class="price">من ٥٠$ شهريًا</span>
+      <p>١٢ منشورًا و٤ مقالات قصيرة في الشهر، بتحرير بشري ومراجعة قبل النشر.</p>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>أعمال مختارة</h2>
+    <ul class="work">
+
+      <li>
+        <a class="name" href="https://hagaza2.blogspot.com/" target="_blank" rel="noopener">فرسان حجازة</a>
+        <span class="kind"> · مدونة توثيق تاريخ قرية حجازة بقوص</span>
+        <p>أجمع مادتها من الكتب والدوريات وأرشيفات الصحف، وأكتب المقالات وأحرّرها، وأدير المدونة. فيها اليوم ١٦٣ مقالًا في سير الأعلام والعائلات والتراث المحلي، وكل معلومة فيها مسندة إلى مصدرها.</p>
+        <a class="visit" href="https://hagaza2.blogspot.com/" target="_blank" rel="noopener">hagaza2.blogspot.com</a>
+      </li>
+
+      <li>
+        <a class="name" href="https://dorratalkhaleej.com" target="_blank" rel="noopener">درة الخليج</a>
+        <span class="kind"> · توريد وتركيب أنظمة التكييف، الدمام</span>
+        <p>أتولى الهوية الرقمية للشركة: الموقع ومحتواه، ونصوص الخدمات ومسارات الطلب، والمحتوى على حسابات التواصل.</p>
+        <a class="visit" href="https://dorratalkhaleej.com" target="_blank" rel="noopener">dorratalkhaleej.com</a>
+      </li>
+
+      <li>
+        <a class="name" href="https://gawaeg.com" target="_blank" rel="noopener">جوة لتكنولوجيا المياه</a>
+        <span class="kind"> · معالجة المياه والتحلية، ساحل البحر الأحمر</span>
+        <p>بنيت الموقع وكتبت صفحاته: الخدمات، ونطاق العمل من الغردقة إلى مرسى علم، وطريقة التواصل مع الفريق.</p>
+        <a class="visit" href="https://gawaeg.com" target="_blank" rel="noopener">gawaeg.com</a>
+      </li>
+
+    </ul>
+  </section>
+
+  <section id="how" class="how">
+    <h2>طريقة العمل</h2>
+    <p>ابعت الموضوع وعدد الكلمات والموعد النهائي، ويوصلك سعر ثابت وتاريخ تسليم قبل أن أبدأ.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>تواصل</h2>
+    <p>للطلب أو السؤال، الواتساب أسرع.</p>
+    <div class="contact-links">
+      <a class="btn" href="https://wa.me/201021542959">واتساب: ‎+20 102 154 2959</a>
+      <a class="btn ghost" href="mailto:bluesky.qsr@gmail.com">البريد الإلكتروني</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>مصطفى عابدين — أسوان، مصر.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
